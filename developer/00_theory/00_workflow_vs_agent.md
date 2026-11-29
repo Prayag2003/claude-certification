@@ -14,9 +14,9 @@ Both workflows and agents use tools. The core difference is **who owns the next 
 
 The base of both workflows and agents is an **Augmented LLM**:
 
-- **Retrieval** — pulling in relevant content
-- **Tools** — taking actions in the world
-- **Memory** — carrying state across a task
+- **Retrieval**: pulling in relevant content
+- **Tools**: taking actions in the world
+- **Memory**: carrying state across a task
 
 ---
 
@@ -41,9 +41,9 @@ If yes, use a workflow.
 
 ## Workflow Shapes
 
-1. **Prompt Chaining** — Break tasks into a fixed sequence where each call works on the previous output.
-2. **Routing** — Classify an incoming request and send it to the handler built for that case.
-3. **Parallelization** — Run independent pieces at once, or run at the same time and compare.
+1. **Prompt Chaining**: Break tasks into a fixed sequence where each call works on the previous output.
+2. **Routing**: Classify an incoming request and send it to the handler built for that case.
+3. **Parallelization**: Run independent pieces at once, or run at the same time and compare.
 
 ---
 
